@@ -2,7 +2,7 @@
 
 ### Timer start
 
-Timer starts on first possible movement in level.
+Timer starts on the frame of first registered movement.
 
 ![](https://speedrun.com/static/blob/3nv02vde.jpg)
 
