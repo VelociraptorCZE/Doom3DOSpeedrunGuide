@@ -39,8 +39,9 @@ Timer ends on a first frame of a switch press or teleport entry.
   - Emulation must run at 100% native speed.
   - No Out of Bounds/Wall skips.
   - No cheats, RTA Only.
+- IL runs taken from full game runs are accepted, as long as they comply with all rules
+- Using a save state is only allowed for main menu resets so you don't have to reboot the entire emulator, loading a save state during gameplay is strictly prohibited.
 - *Tip: OBS is recommended for recording, as it allows you to easily set exact integer FPS values in the video settings.*
-- *IL runs taken from full game runs are accepted, as long as they comply with all rules*
 
 ### Final time calculation
 
