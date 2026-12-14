@@ -2,52 +2,59 @@
 
 ### Timer start
 
-Timer starts on the frame of first registered movement.
+Timing begins on the first frame of registered player movement.
 
 ![](https://speedrun.com/static/blob/3nv02vde.jpg)
 
-> *One frame before timer start: pistol is raising and Doomguy still can't move*
+> *One frame before timer start: the pistol is still raising and the player has not moved.*
 
 ---
 
 ![](https://speedrun.com/static/blob/dz44jqmz.jpg)
 
-> *__Timer starts here:__ Doomguy moved by an inch, it's very minute, but it's there - therefore first possible movement*
+> *__Timer starts here:__ The first visible player movement occurs, however slight.*
 
 ---
 
 ### Timer end
 
-Timer ends on a first frame of a switch press or teleport entry.
+Timing ends on the first frame of exit switch activation or exit teleport entry.
 
 ![](https://speedrun.com/static/blob/wzx9r37z.jpg)
-> *One frame before timer end: switch is still inactive*
+
+> *One frame before timer end: the switch remains inactive.*
 
 ---
 
 ![](https://speedrun.com/static/blob/rz264joe.jpg)
-> *__Timer ends here__: Switch was just activated (final time: 10.983s - see example below)*
+
+> *__Timer ends here:__ The exit switch is activated.*
 
 ---
 
 ### Run & emulation rules
 
-- __Capture Settings:__ Recordings must use a __Constant Frame Rate__ with zero dropped or skipped frames during capture. Use either 30 or 60 FPS.
+- __Recording:__ Footage must be continuous, recorded at a constant 30 or 60 FPS, with no dropped or skipped capture frames.
 - __Individual Level (IL) Requirements:__
-  - Runs must be __Pistol Start__ only.
-  - Recordings must include the level selection prior to the run through main menu.
+  - Pistol starts only.
+  - Recordings must show level selection through the main menu.
+  - ILs extracted from full-game runs are prohibited under this ruleset and fall under the Stocked Entry category.
   - Emulation must run at 100% native speed.
-  - No Out of Bounds/Wall skips.
-  - No cheats, RTA Only.
-- IL runs taken from full game runs are accepted, as long as they comply with all rules
-- Using a save state is only allowed for main menu resets so you don't have to reboot the entire emulator, loading a save state during gameplay is strictly prohibited.
-- *Tip: OBS is recommended for recording, as it allows you to easily set exact integer FPS values in the video settings.*
+  - Out-of-bounds movement and wall skips are prohibited.
+  - Cheats and tool-assisted gameplay are prohibited. RTA only.
+  - __Pausing is prohibited.__ Any in-game or emulator-level pause or manual suspension between level entry and the timing endpoint invalidates the run, regardless of duration or intent.
+- Save states may only be used to return to the main menu. Loading save states during gameplay is prohibited.
+- *OBS is recommended for recording at a constant frame rate.*
 
 ### Final time calculation
 
-You can use the timeline in DaVinci Resolve to calculate the final time. Timeline framerate __MUST__ be in sync with recorded video framerate. Final time is always rounded into __3 decimal places__. You can either calculate time using total frames in your run like this:
+The timing timeline must match the recording's frame rate. Calculate the final time using:
 
 - __(endFrame - startFrame) / FPS__
-- __Example__: __1189 / 60 = 19.817s&#xA0;__
+- __Example:__ 1189 / 60 = 19.817s
 
-### If unsure of your final time, submit your run. Moderators will retime it if necessary.
+Final times must be rounded to three decimal places.
+
+### Verification
+
+All submitted runs are manually retimed by moderators. Autosplitter results are not authoritative. If unsure of your final time, submit the run for verification.
