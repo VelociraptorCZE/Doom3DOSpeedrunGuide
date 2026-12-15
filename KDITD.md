@@ -1,6 +1,6 @@
 # Knee Deep in the Dead
 
-### Classic
+### Run: Any%
 
 Complete Episode 1 on any of the first three difficulties.
 
